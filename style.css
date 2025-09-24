@@ -117,7 +117,7 @@ a {
 }
 
 .season-cover.season-6 {
-  background-image: url('season 6.png');
+  background-image: url('season 6(1).png');
 }
 
 .season-cover.season-7 {
@@ -130,6 +130,26 @@ a {
 
 .season-cover.season-9 {
   background-image: url('season 9.png');
+}
+
+.season-cover.allstars-1 {
+  background-image: url('all stars 1.png');
+}
+
+.season-cover.allstars-2 {
+  background-image: url('all stars 2.png');
+}
+
+.season-cover.allstars-3 {
+  background-image: url('all stars 3.png');
+}
+
+.season-cover.allwinners-1 {
+  background-image: url('all winers 1.png');
+}
+
+.season-cover.allwinners-2 {
+  background: linear-gradient(45deg, #ffd700, #000000, #8b0000);
 }
 
 .season-number {
